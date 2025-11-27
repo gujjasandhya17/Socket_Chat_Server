@@ -6,7 +6,7 @@ A simple TCP chat server implementation using Python's standard library. The ser
 
 - Multiple client support (10+ concurrent users)
 - User authentication with unique usernames
-- Public messaging
+- Public messaging  
 - Private messaging (DM)
 - Active user listing (WHO command)
 - Automatic idle timeout (60 seconds)
